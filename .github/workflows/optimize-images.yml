@@ -31,10 +31,10 @@ jobs:
       contents: write
     steps:
       - name: リポジトリチェックアウト
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: 画像圧縮実行
-        uses: calibreapp/image-actions@main
+        uses: calibreapp/image-actions@9d037c06280028c110ff61c433ad4dc7d33c3c43 # v1.5.0（版を固定。@mainだと中身が勝手に変わるため）
         id: calibre
         with:
           githubToken: ${{ secrets.GITHUB_TOKEN }}
